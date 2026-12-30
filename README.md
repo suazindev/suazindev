@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Suazin: juegos y programas para Windows"></p>
 
-**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar y un Windows preparado para jugar. [English below](#english)
+**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar, un programa de macros y un Windows preparado para jugar. [English below](#english)
 
 <table>
 <tr>
@@ -19,9 +19,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="suazinos.jpg" alt="Logo de SuazinOS, una S roja">
+<a href="https://github.com/suazindev/nimbo"><img src="nimbo.jpg" alt="Nimbo mostrando los botones de un mando y sus funciones"></a>
+<h3><a href="https://github.com/suazindev/nimbo">Nimbo</a></h3>
+<b>Macros y teclas a tu gusto, en Rust.</b> Cambia lo que hace cada botón del teclado, el ratón o el mando, con un perfil para cada juego. Controla también la luz y el DPI de los Razer. Un solo <code>.exe</code>, sin instalación ni conexión.
+<br><br><a href="https://github.com/suazindev/nimbo#descargar"><b>Descargar para Windows</b></a>
 </td>
 <td width="50%" valign="top">
+<img src="suazinos.jpg" alt="Logo de SuazinOS, una S roja">
 <h3>SuazinOS</h3>
 <b>Windows 11 Pro preparado para jugar.</b> Unos scripts crean la imagen desde la ISO oficial de Microsoft. Cada ajuste lleva escrito para qué sirve y qué riesgo tiene.
 <br><br><b>En desarrollo</b>
@@ -29,12 +33,7 @@
 </tr>
 </table>
 
-### En el taller
-
-| Proyecto | Qué es | Hecho con |
-|---|---|---|
-| **[Nimbo](https://github.com/suazindev/nimbo)** | Macros, reasignación de teclas, perfiles e iluminación para periféricos Razer. Un solo `.exe`, sin conexión | Rust |
-| **Nolvides** | App móvil de recordatorios, listas, compras y medicación | React Native, Expo |
+**En el taller:** Nolvides, una app móvil de recordatorios, listas, compras y medicación, hecha con React Native y Expo.
 
 El código de estos proyectos es privado por ahora.
 
@@ -50,6 +49,6 @@ Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su c
 
 - **[Krakaboom!](https://suazindev.itch.io/krakaboom)**: a 3D horde survival game. You move and dodge, your weapons do the attacking. 16 characters, 48 weapons, 24 maps, up to 4 players. [Get it on itch.io](https://suazindev.itch.io/krakaboom)
 - **[Zentella](https://github.com/suazindev/zentella)**: a gaming browser in Rust, under 3 MB, with its own Direct2D interface. It puts background tabs to sleep while you play. [Download for Windows](https://github.com/suazindev/zentella#descargar)
+- **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and per-game profiles for any keyboard, mouse or controller, plus lighting and DPI for Razer devices. A single `.exe` in Rust, no install, works offline. Not affiliated with Razer Inc. [Download for Windows](https://github.com/suazindev/nimbo#descargar)
 - **SuazinOS**: scripts that build a gaming-ready Windows 11 Pro image from Microsoft's official ISO. In development.
-- **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and lighting for Razer devices, in Rust. Not affiliated with Razer Inc.
 - **Nolvides**: a mobile app for reminders, lists, shopping and medication.
