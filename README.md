@@ -31,13 +31,21 @@
 <br><br><b>En desarrollo</b>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/suazindev/rustcord-rojo"><img src="rustcord.jpg" alt="Logo de RustCord Rojo, un bocadillo con ojos en rojo"></a>
+<h3><a href="https://github.com/suazindev/rustcord-rojo">RustCord Rojo</a></h3>
+<b>Un cliente de Discord ligero, en Rust.</b> Mi edición de <a href="https://github.com/VRonGitHub/RustCord">RustCord</a>, de VRonGitHub, con logo e interfaz en rojo, banners y colores de perfil propios, y los directos en 4K a tamaño completo.
+<br><br><a href="https://github.com/suazindev/rustcord-rojo#descargar"><b>Descargar para Windows</b></a>
+</td>
+</tr>
 </table>
 
 **En el taller:** Nolvides, una app móvil de recordatorios, listas, compras y medicación, hecha con React Native y Expo.
 
-El código de estos proyectos es privado por ahora.
+El código de estos proyectos es privado por ahora, menos el de RustCord Rojo, que está en su repositorio.
 
-Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su código y su diseño son propios. Nimbo no tiene relación con Razer Inc.
+Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su código y su diseño son propios. Nimbo no tiene relación con Razer Inc. RustCord Rojo es una versión modificada y sin fines comerciales de RustCord; no es obra de su autor ni de Discord.
 
 **Trabajo con:** Rust · TypeScript · three.js · Direct2D · PowerShell
 
@@ -45,10 +53,11 @@ Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su c
 
 ## English
 
-**I make games and Windows software.** Most of it is in Spanish, and the source is private for now.
+**I make games and Windows software.** Most of it is in Spanish, and the source is private for now, except for RustCord Rojo.
 
 - **[Krakaboom!](https://suazindev.itch.io/krakaboom)**: a 3D horde survival game. You move and dodge, your weapons do the attacking. 16 characters, 48 weapons, 24 maps, up to 4 players. [Get it on itch.io](https://suazindev.itch.io/krakaboom)
 - **[Zentella](https://github.com/suazindev/zentella)**: a gaming browser in Rust, under 3 MB, with its own Direct2D interface. It puts background tabs to sleep while you play. [Download for Windows](https://github.com/suazindev/zentella#descargar)
 - **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and per-game profiles for any keyboard, mouse or controller, plus lighting and DPI for Razer devices. A single `.exe` in Rust, no install, works offline. Not affiliated with Razer Inc. [Download for Windows](https://github.com/suazindev/nimbo#descargar)
+- **[RustCord Rojo](https://github.com/suazindev/rustcord-rojo)**: my red edition of [RustCord](https://github.com/VRonGitHub/RustCord) by VRonGitHub, a lightweight Discord client in Rust, with custom profile banners and colours. Noncommercial; not made or endorsed by RustCord's author or Discord. [Download for Windows](https://github.com/suazindev/rustcord-rojo#descargar)
 - **SuazinOS**: scripts that build a gaming-ready Windows 11 Pro image from Microsoft's official ISO. In development.
 - **Nolvides**: a mobile app for reminders, lists, shopping and medication.
