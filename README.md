@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Suazin: juegos y programas para Windows"></p>
 
-**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar, un programa de macros, un editor de clips automático y un Windows preparado para jugar. [English below](#english)
+**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar, un programa de macros, un editor de clips automático, una grabadora de partidas y un Windows preparado para jugar. [English below](#english)
 
 <table>
 <tr>
@@ -45,6 +45,14 @@
 <br><br><a href="https://github.com/suazindev/editor-partidas#descargar"><b>Descargar para Windows</b></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/suazindev/rekaz-tv"><img src="rekaz-tv.jpg" alt="Biblioteca de clips de Rekaz TV"></a>
+<h3><a href="https://github.com/suazindev/rekaz-tv">Rekaz TV</a></h3>
+<b>Graba tus partidas y guarda clips, en Rust.</b> Una tecla guarda lo que acaba de pasar. En 2K o 4K, sin pagar, y con el juego, Discord y el micrófono en pistas separadas. Menos de 200 MB de RAM, sin cuenta ni conexión.
+<br><br><a href="https://github.com/suazindev/rekaz-tv#descargar"><b>Descargar para Windows</b></a>
+</td>
+</tr>
 </table>
 
 **En el taller:** Nolvides, una app móvil de recordatorios, listas, compras y medicación, hecha con React Native y Expo.
@@ -66,5 +74,6 @@ Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su c
 - **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and per-game profiles for any keyboard, mouse or controller, plus lighting and DPI for Razer devices. A single `.exe` in Rust, no install, works offline. Not affiliated with Razer Inc. [Download for Windows](https://github.com/suazindev/nimbo#descargar)
 - **[ZenCord](https://github.com/suazindev/zencord)**: a lightweight Discord client in Rust, in red, with custom profile banners and colours. Based on [RustCord](https://github.com/VRonGitHub/RustCord) by VRonGitHub. Noncommercial; not made or endorsed by RustCord's author or Discord. [Download for Windows](https://github.com/suazindev/zencord#descargar)
 - **[Editor de partidas](https://github.com/suazindev/editor-partidas)**: finds the kill streaks in your Counter-Strike, Call of Duty and Fortnite recordings and exports them as clips or one edited video, up to 4K. [Download for Windows](https://github.com/suazindev/editor-partidas#descargar)
+- **[Rekaz TV](https://github.com/suazindev/rekaz-tv)**: a lightweight game recorder in Rust. One key saves what just happened, in 2K or 4K, with game, Discord and microphone on separate tracks. Under 200 MB of RAM, no account, works offline. [Download for Windows](https://github.com/suazindev/rekaz-tv#descargar)
 - **SuazinOS**: scripts that build a gaming-ready Windows 11 Pro image from Microsoft's official ISO. In development.
 - **Nolvides**: a mobile app for reminders, lists, shopping and medication.
