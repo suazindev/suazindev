@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Suazin: juegos y programas para Windows"></p>
 
-**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar, un programa de macros y un Windows preparado para jugar. [English below](#english)
+**Hago juegos y programas para Windows.** Un juego de hordas en 3D, un navegador en Rust pensado para jugar, un programa de macros, un editor de clips automático y un Windows preparado para jugar. [English below](#english)
 
 <table>
 <tr>
@@ -38,6 +38,12 @@
 <b>Un cliente de Discord ligero, en Rust.</b> Ligero, sin Electron y en rojo, con banner y colores de perfil propios y los directos en 4K a tamaño completo. Basado en <a href="https://github.com/VRonGitHub/RustCord">RustCord</a>, de VRonGitHub.
 <br><br><a href="https://github.com/suazindev/zencord#descargar"><b>Descargar para Windows</b></a>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/suazindev/editor-partidas"><img src="editor-partidas.jpg" alt="Editor de partidas con una lista de jugadas y una marca roja por cada baja"></a>
+<h3><a href="https://github.com/suazindev/editor-partidas">Editor de partidas</a></h3>
+<b>Encuentra tus mejores jugadas solo.</b> Le das una carpeta de clips de Counter-Strike, Call of Duty o Fortnite, busca las rachas de bajas y las exporta sueltas o en un vídeo montado, hasta en 4K. Hecho con Python y ffmpeg.
+<br><br><a href="https://github.com/suazindev/editor-partidas#descargar"><b>Descargar para Windows</b></a>
+</td>
 </tr>
 </table>
 
@@ -47,7 +53,7 @@ El código de estos proyectos es privado por ahora, menos el de ZenCord, que est
 
 Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su código y su diseño son propios. Nimbo no tiene relación con Razer Inc. ZenCord es una versión modificada y sin fines comerciales de RustCord; no es obra de su autor ni de Discord.
 
-**Trabajo con:** Rust · TypeScript · three.js · Direct2D · PowerShell
+**Trabajo con:** Rust · TypeScript · three.js · Direct2D · Python · PowerShell
 
 ---
 
@@ -59,5 +65,6 @@ Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su c
 - **[Zentella](https://github.com/suazindev/zentella)**: a gaming browser in Rust, under 3 MB, with its own Direct2D interface. It puts background tabs to sleep while you play. [Download for Windows](https://github.com/suazindev/zentella#descargar)
 - **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and per-game profiles for any keyboard, mouse or controller, plus lighting and DPI for Razer devices. A single `.exe` in Rust, no install, works offline. Not affiliated with Razer Inc. [Download for Windows](https://github.com/suazindev/nimbo#descargar)
 - **[ZenCord](https://github.com/suazindev/zencord)**: a lightweight Discord client in Rust, in red, with custom profile banners and colours. Based on [RustCord](https://github.com/VRonGitHub/RustCord) by VRonGitHub. Noncommercial; not made or endorsed by RustCord's author or Discord. [Download for Windows](https://github.com/suazindev/zencord#descargar)
+- **[Editor de partidas](https://github.com/suazindev/editor-partidas)**: finds the kill streaks in your Counter-Strike, Call of Duty and Fortnite recordings and exports them as clips or one edited video, up to 4K. [Download for Windows](https://github.com/suazindev/editor-partidas#descargar)
 - **SuazinOS**: scripts that build a gaming-ready Windows 11 Pro image from Microsoft's official ISO. In development.
 - **Nolvides**: a mobile app for reminders, lists, shopping and medication.
