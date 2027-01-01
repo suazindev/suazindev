@@ -39,10 +39,10 @@
 <br><br><a href="https://github.com/suazindev/zencord#descargar"><b>Descargar para Windows</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/suazindev/editor-partidas"><img src="editor-partidas.jpg" alt="Editor de partidas con una lista de jugadas y una marca roja por cada baja"></a>
-<h3><a href="https://github.com/suazindev/editor-partidas">Editor de partidas</a></h3>
+<a href="https://github.com/suazindev/fragmora"><img src="fragmora.jpg" alt="Fragmora con una lista de jugadas y una marca por cada baja"></a>
+<h3><a href="https://github.com/suazindev/fragmora">Fragmora</a></h3>
 <b>Encuentra tus mejores jugadas solo.</b> Le das una carpeta de clips de Counter-Strike, Call of Duty o Fortnite, busca las rachas de bajas y las exporta sueltas o en un vídeo montado, hasta en 4K. Hecho con Python y ffmpeg.
-<br><br><a href="https://github.com/suazindev/editor-partidas#descargar"><b>Descargar para Windows</b></a>
+<br><br><a href="https://github.com/suazindev/fragmora#descargar"><b>Descargar para Windows</b></a>
 </td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@ Zentella toma ideas de [RIFT](https://github.com/ordasin/rift), de ordasin; su c
 - **[Zentella](https://github.com/suazindev/zentella)**: a gaming browser in Rust, under 3 MB, with its own Direct2D interface. It puts background tabs to sleep while you play. [Download for Windows](https://github.com/suazindev/zentella#descargar)
 - **[Nimbo](https://github.com/suazindev/nimbo)**: macros, key remapping and per-game profiles for any keyboard, mouse or controller, plus lighting and DPI for Razer devices. A single `.exe` in Rust, no install, works offline. Not affiliated with Razer Inc. [Download for Windows](https://github.com/suazindev/nimbo#descargar)
 - **[ZenCord](https://github.com/suazindev/zencord)**: a lightweight Discord client in Rust, in red, with custom profile banners and colours. Based on [RustCord](https://github.com/VRonGitHub/RustCord) by VRonGitHub. Noncommercial; not made or endorsed by RustCord's author or Discord. [Download for Windows](https://github.com/suazindev/zencord#descargar)
-- **[Editor de partidas](https://github.com/suazindev/editor-partidas)**: finds the kill streaks in your Counter-Strike, Call of Duty and Fortnite recordings and exports them as clips or one edited video, up to 4K. [Download for Windows](https://github.com/suazindev/editor-partidas#descargar)
+- **[Fragmora](https://github.com/suazindev/fragmora)**: finds the kill streaks in your Counter-Strike, Call of Duty and Fortnite recordings and exports them as clips or one edited video, up to 4K. [Download for Windows](https://github.com/suazindev/fragmora#descargar)
 - **[Rekaz TV](https://github.com/suazindev/rekaz-tv)**: a lightweight game recorder in Rust. One key saves what just happened, in 2K or 4K, with game, Discord and microphone on separate tracks. Under 200 MB of RAM, no account, works offline. [Download for Windows](https://github.com/suazindev/rekaz-tv#descargar)
 - **SuazinOS**: scripts that build a gaming-ready Windows 11 Pro image from Microsoft's official ISO. In development.
 - **Nolvides**: a mobile app for reminders, lists, shopping and medication.
